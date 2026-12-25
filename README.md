@@ -17,7 +17,7 @@
   [![Website](https://img.shields.io/badge/Website-facehex.qzz.io-black?style=for-the-badge)](https://facehex.qzz.io/)
 </div>
 
----
+--- 
 
 ## 🌌 Where Reality Evolves
 **FaceHex** is a premium, real-time face-swapping engine engineered exclusively for Android. By fusing intelligent facial analysis, computer vision, and high-fidelity live rendering, FaceHex delivers smooth, natural identity transformations directly through your device's camera.
